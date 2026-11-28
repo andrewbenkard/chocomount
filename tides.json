@@ -1,31 +1,9 @@
 {
-  "fetched_at": "2026-11-28T02:00:00Z",
+  "fetched_at": "2026-11-28T18:51:58Z",
   "station": "Silver Eel Pond, Fishers Island, NY",
   "station_id": "8510719",
   "datum": "MLLW",
   "days": {
-    "2026-11-27": [
-      {
-        "type": "L",
-        "time": "4:54 AM",
-        "height": 0.1
-      },
-      {
-        "type": "H",
-        "time": "11:06 AM",
-        "height": 3.2
-      },
-      {
-        "type": "L",
-        "time": "5:58 PM",
-        "height": -0.3
-      },
-      {
-        "type": "H",
-        "time": "11:40 PM",
-        "height": 2.2
-      }
-    ],
     "2026-11-28": [
       {
         "type": "L",
@@ -299,6 +277,28 @@
       {
         "type": "H",
         "time": "10:21 PM",
+        "height": 2.0
+      }
+    ],
+    "2026-12-11": [
+      {
+        "type": "L",
+        "time": "4:25 AM",
+        "height": 0.5
+      },
+      {
+        "type": "H",
+        "time": "10:36 AM",
+        "height": 2.6
+      },
+      {
+        "type": "L",
+        "time": "5:16 PM",
+        "height": 0.1
+      },
+      {
+        "type": "H",
+        "time": "11:09 PM",
         "height": 2.0
       }
     ]
