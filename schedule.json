@@ -1,54 +1,6 @@
 {
-  "fetched_at": "2026-11-30T23:55:50",
+  "fetched_at": "2026-12-01T08:52:30",
   "days": [
-    {
-      "date": "2026-11-30",
-      "label": "Monday, November 30, 2026",
-      "directions": [
-        {
-          "direction": "From New London",
-          "sailings": [
-            {
-              "time": "7:00 AM",
-              "vehicle_spaces": 14
-            },
-            {
-              "time": "11:30 AM",
-              "vehicle_spaces": 19
-            },
-            {
-              "time": "3:30 PM",
-              "vehicle_spaces": 15
-            },
-            {
-              "time": "6:15 PM",
-              "vehicle_spaces": 25
-            }
-          ]
-        },
-        {
-          "direction": "From Fishers Island",
-          "sailings": [
-            {
-              "time": "8:15 AM",
-              "vehicle_spaces": 3
-            },
-            {
-              "time": "12:45 PM",
-              "vehicle_spaces": 7
-            },
-            {
-              "time": "4:45 PM",
-              "vehicle_spaces": 22
-            },
-            {
-              "time": "7:00 PM",
-              "vehicle_spaces": 25
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-01",
       "label": "Tuesday, December 1, 2026",
@@ -66,7 +18,7 @@
             },
             {
               "time": "3:30 PM",
-              "vehicle_spaces": 15
+              "vehicle_spaces": 16
             },
             {
               "time": "6:15 PM",
@@ -79,7 +31,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 3
+              "vehicle_spaces": 4
             },
             {
               "time": "12:45 PM",
@@ -171,7 +123,7 @@
             },
             {
               "time": "12:45 PM",
-              "vehicle_spaces": 14
+              "vehicle_spaces": 15
             },
             {
               "time": "4:45 PM",
@@ -219,7 +171,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 19
+              "vehicle_spaces": 18
             },
             {
               "time": "12:45 PM",
@@ -258,7 +210,7 @@
             },
             {
               "time": "3:30 PM",
-              "vehicle_spaces": 24
+              "vehicle_spaces": 23
             },
             {
               "time": "6:15 PM",
@@ -402,7 +354,7 @@
             },
             {
               "time": "3:30 PM",
-              "vehicle_spaces": 23
+              "vehicle_spaces": 22
             },
             {
               "time": "6:15 PM",
@@ -415,7 +367,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 19
+              "vehicle_spaces": 18
             },
             {
               "time": "12:45 PM",
@@ -663,6 +615,54 @@
             },
             {
               "time": "4:15 PM",
+              "vehicle_spaces": 25
+            },
+            {
+              "time": "7:00 PM",
+              "vehicle_spaces": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "label": "Monday, December 14, 2026",
+      "directions": [
+        {
+          "direction": "From New London",
+          "sailings": [
+            {
+              "time": "7:00 AM",
+              "vehicle_spaces": 25
+            },
+            {
+              "time": "11:30 AM",
+              "vehicle_spaces": 25
+            },
+            {
+              "time": "3:30 PM",
+              "vehicle_spaces": 24
+            },
+            {
+              "time": "6:15 PM",
+              "vehicle_spaces": 25
+            }
+          ]
+        },
+        {
+          "direction": "From Fishers Island",
+          "sailings": [
+            {
+              "time": "8:15 AM",
+              "vehicle_spaces": 24
+            },
+            {
+              "time": "12:45 PM",
+              "vehicle_spaces": 25
+            },
+            {
+              "time": "4:45 PM",
               "vehicle_spaces": 25
             },
             {
