@@ -1,19 +1,4 @@
 {
-  "fetched_at": "2026-12-06T01:03:56Z",
-  "days": {
-    "2026-12-05": "Rain, 54°F",
-    "2026-12-06": "Overcast, 52°F",
-    "2026-12-07": "Rain, 60°F",
-    "2026-12-08": "Partly cloudy, 46°F",
-    "2026-12-09": "Overcast, 50°F",
-    "2026-12-10": "Light showers, 48°F",
-    "2026-12-11": "Light rain, 43°F",
-    "2026-12-12": "Overcast, 47°F",
-    "2026-12-13": "Light drizzle, 54°F",
-    "2026-12-14": "Light showers, 56°F",
-    "2026-12-15": "Overcast, 43°F",
-    "2026-12-16": "Overcast, 45°F",
-    "2026-12-17": "Overcast, 39°F",
-    "2026-12-18": "Partly cloudy, 40°F"
-  }
+  "fetched_at": "2026-12-06T19:15:52Z",
+  "days": {}
 }
