@@ -1,34 +1,6 @@
 {
-  "fetched_at": "2026-12-05T19:06:33",
+  "fetched_at": "2026-12-06T00:49:31",
   "days": [
-    {
-      "date": "2026-12-05",
-      "label": "Saturday, December 5, 2026",
-      "directions": [
-        {
-          "direction": "From New London",
-          "sailings": [
-            {
-              "time": "6:15 PM",
-              "vehicle_spaces": 23
-            }
-          ]
-        },
-        {
-          "direction": "From Fishers Island",
-          "sailings": [
-            {
-              "time": "4:45 PM",
-              "vehicle_spaces": 21
-            },
-            {
-              "time": "7:00 PM",
-              "vehicle_spaces": 23
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-06",
       "label": "Sunday, December 6, 2026",
@@ -59,7 +31,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 16
+              "vehicle_spaces": 13
             },
             {
               "time": "12:45 PM",
@@ -647,6 +619,54 @@
             },
             {
               "time": "9:45 PM",
+              "vehicle_spaces": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "label": "Saturday, December 19, 2026",
+      "directions": [
+        {
+          "direction": "From New London",
+          "sailings": [
+            {
+              "time": "7:00 AM",
+              "vehicle_spaces": 25
+            },
+            {
+              "time": "11:30 AM",
+              "vehicle_spaces": 24
+            },
+            {
+              "time": "3:30 PM",
+              "vehicle_spaces": 25
+            },
+            {
+              "time": "6:15 PM",
+              "vehicle_spaces": 25
+            }
+          ]
+        },
+        {
+          "direction": "From Fishers Island",
+          "sailings": [
+            {
+              "time": "8:15 AM",
+              "vehicle_spaces": 25
+            },
+            {
+              "time": "12:45 PM",
+              "vehicle_spaces": 25
+            },
+            {
+              "time": "4:45 PM",
+              "vehicle_spaces": 25
+            },
+            {
+              "time": "7:00 PM",
               "vehicle_spaces": 25
             }
           ]
