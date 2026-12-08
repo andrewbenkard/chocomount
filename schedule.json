@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T00:20:49",
+  "fetched_at": "2026-12-08T06:22:50",
   "days": [
     {
       "date": "2026-12-08",
@@ -10,7 +10,7 @@
           "sailings": [
             {
               "time": "7:00 AM",
-              "vehicle_spaces": 13
+              "vehicle_spaces": 12
             },
             {
               "time": "11:30 AM",
@@ -75,7 +75,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 10
+              "vehicle_spaces": 9
             },
             {
               "time": "4:45 PM",
