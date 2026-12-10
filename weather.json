@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-09T04:14:20Z",
+  "fetched_at": "2026-12-10T01:29:19Z",
   "days": {
-    "2026-12-08": "Clear sky, 50°F",
-    "2026-12-09": "Clear sky, 49°F",
-    "2026-12-10": "Light drizzle, 48°F",
-    "2026-12-11": "Light drizzle, 45°F",
-    "2026-12-12": "Clear sky, 44°F",
-    "2026-12-13": "Overcast, 48°F",
-    "2026-12-14": "Rain, 58°F",
-    "2026-12-15": "Light drizzle, 58°F",
-    "2026-12-16": "Light drizzle, 50°F",
-    "2026-12-17": "Partly cloudy, 42°F",
-    "2026-12-18": "Light drizzle, 40°F",
-    "2026-12-19": "Light drizzle, 42°F",
-    "2026-12-20": "Snow, 40°F",
-    "2026-12-21": "Heavy snow, 36°F"
+    "2026-12-09": "Overcast, 51°F",
+    "2026-12-10": "Overcast, 49°F",
+    "2026-12-11": "Overcast, 46°F",
+    "2026-12-12": "Overcast, 45°F",
+    "2026-12-13": "Overcast, 51°F",
+    "2026-12-14": "Light showers, 57°F",
+    "2026-12-15": "Showers, 60°F",
+    "2026-12-16": "Overcast, 42°F",
+    "2026-12-17": "Overcast, 40°F",
+    "2026-12-18": "Overcast, 44°F",
+    "2026-12-19": "Light drizzle, 46°F",
+    "2026-12-20": "Heavy snow, 44°F",
+    "2026-12-21": "Snow, 35°F",
+    "2026-12-22": "Partly cloudy, 38°F"
   }
 }
