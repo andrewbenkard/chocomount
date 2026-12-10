@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T01:18:15",
+  "fetched_at": "2026-12-10T08:06:47",
   "days": [
     {
       "date": "2026-12-10",
@@ -14,11 +14,11 @@
             },
             {
               "time": "11:30 AM",
-              "vehicle_spaces": 16
+              "vehicle_spaces": 15
             },
             {
               "time": "3:30 PM",
-              "vehicle_spaces": 19
+              "vehicle_spaces": 18
             },
             {
               "time": "6:15 PM",
@@ -31,7 +31,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 14
+              "vehicle_spaces": 13
             },
             {
               "time": "12:45 PM",
@@ -39,7 +39,7 @@
             },
             {
               "time": "4:45 PM",
-              "vehicle_spaces": 16
+              "vehicle_spaces": 15
             },
             {
               "time": "7:00 PM",
@@ -135,7 +135,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 20
+              "vehicle_spaces": 19
             },
             {
               "time": "12:45 PM",
