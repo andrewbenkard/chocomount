@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T03:58:00",
+  "fetched_at": "2026-12-12T10:01:40",
   "days": [
     {
       "date": "2026-12-12",
@@ -8,10 +8,6 @@
         {
           "direction": "From New London",
           "sailings": [
-            {
-              "time": "7:00 AM",
-              "vehicle_spaces": 22
-            },
             {
               "time": "11:30 AM",
               "vehicle_spaces": 25
@@ -31,7 +27,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 13
+              "vehicle_spaces": 12
             },
             {
               "time": "12:45 PM",
@@ -219,7 +215,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 13
+              "vehicle_spaces": 12
             },
             {
               "time": "4:45 PM",
