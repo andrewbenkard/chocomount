@@ -1,30 +1,6 @@
 {
-  "fetched_at": "2026-12-18T22:40:17",
+  "fetched_at": "2026-12-19T15:41:40",
   "days": [
-    {
-      "date": "2026-12-18",
-      "label": "Friday, December 18, 2026",
-      "directions": [
-        {
-          "direction": "From New London",
-          "sailings": [
-            {
-              "time": "9:00 PM",
-              "vehicle_spaces": 25
-            }
-          ]
-        },
-        {
-          "direction": "From Fishers Island",
-          "sailings": [
-            {
-              "time": "9:45 PM",
-              "vehicle_spaces": 25
-            }
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-19",
       "label": "Saturday, December 19, 2026",
@@ -33,16 +9,8 @@
           "direction": "From New London",
           "sailings": [
             {
-              "time": "7:00 AM",
-              "vehicle_spaces": 21
-            },
-            {
-              "time": "11:30 AM",
-              "vehicle_spaces": 23
-            },
-            {
               "time": "3:30 PM",
-              "vehicle_spaces": 18
+              "vehicle_spaces": 17
             },
             {
               "time": "6:15 PM",
@@ -54,12 +22,8 @@
           "direction": "From Fishers Island",
           "sailings": [
             {
-              "time": "8:15 AM",
-              "vehicle_spaces": 12
-            },
-            {
               "time": "12:45 PM",
-              "vehicle_spaces": 16
+              "vehicle_spaces": 15
             },
             {
               "time": "4:45 PM",
@@ -86,7 +50,7 @@
             },
             {
               "time": "11:30 AM",
-              "vehicle_spaces": 25
+              "vehicle_spaces": 23
             },
             {
               "time": "3:00 PM",
@@ -103,11 +67,11 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 19
+              "vehicle_spaces": 17
             },
             {
               "time": "12:45 PM",
-              "vehicle_spaces": 24
+              "vehicle_spaces": 23
             },
             {
               "time": "4:15 PM",
@@ -138,7 +102,7 @@
             },
             {
               "time": "3:30 PM",
-              "vehicle_spaces": 18
+              "vehicle_spaces": 17
             },
             {
               "time": "6:15 PM",
@@ -151,7 +115,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 16
+              "vehicle_spaces": 13
             },
             {
               "time": "12:45 PM",
@@ -607,6 +571,38 @@
             },
             {
               "time": "4:45 PM",
+              "vehicle_spaces": 25
+            },
+            {
+              "time": "7:00 PM",
+              "vehicle_spaces": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "label": "Friday, January 1, 2027",
+      "directions": [
+        {
+          "direction": "From New London",
+          "sailings": [
+            {
+              "time": "10:00 AM",
+              "vehicle_spaces": 25
+            },
+            {
+              "time": "6:15 PM",
+              "vehicle_spaces": 25
+            }
+          ]
+        },
+        {
+          "direction": "From Fishers Island",
+          "sailings": [
+            {
+              "time": "11:15 AM",
               "vehicle_spaces": 25
             },
             {
