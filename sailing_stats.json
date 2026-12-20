@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:08:58Z",
+  "generated_at": "2026-12-20T16:08:58Z",
   "window_days": 70,
   "min_sailings": 6,
   "sold_out_threshold": 0.333,
@@ -888,30 +888,10 @@
       "dow": 6,
       "day": "Saturday",
       "direction": "From Fishers Island",
-      "time": "11:15 AM",
-      "sailings": 1,
-      "sold_out": 0,
-      "sold_out_rate": 0.0,
-      "often_sells_out": false
-    },
-    {
-      "dow": 6,
-      "day": "Saturday",
-      "direction": "From Fishers Island",
       "time": "12:45 PM",
-      "sailings": 9,
+      "sailings": 10,
       "sold_out": 1,
-      "sold_out_rate": 0.111,
-      "often_sells_out": false
-    },
-    {
-      "dow": 6,
-      "day": "Saturday",
-      "direction": "From Fishers Island",
-      "time": "2:15 PM",
-      "sailings": 1,
-      "sold_out": 1,
-      "sold_out_rate": 1.0,
+      "sold_out_rate": 0.1,
       "often_sells_out": false
     },
     {
@@ -929,17 +909,7 @@
       "day": "Saturday",
       "direction": "From Fishers Island",
       "time": "4:45 PM",
-      "sailings": 9,
-      "sold_out": 0,
-      "sold_out_rate": 0.0,
-      "often_sells_out": false
-    },
-    {
-      "dow": 6,
-      "day": "Saturday",
-      "direction": "From Fishers Island",
-      "time": "5:15 PM",
-      "sailings": 1,
+      "sailings": 10,
       "sold_out": 0,
       "sold_out_rate": 0.0,
       "often_sells_out": false
@@ -968,28 +938,8 @@
       "dow": 6,
       "day": "Saturday",
       "direction": "From New London",
-      "time": "10:00 AM",
-      "sailings": 1,
-      "sold_out": 0,
-      "sold_out_rate": 0.0,
-      "often_sells_out": false
-    },
-    {
-      "dow": 6,
-      "day": "Saturday",
-      "direction": "From New London",
       "time": "11:30 AM",
-      "sailings": 9,
-      "sold_out": 0,
-      "sold_out_rate": 0.0,
-      "often_sells_out": false
-    },
-    {
-      "dow": 6,
-      "day": "Saturday",
-      "direction": "From New London",
-      "time": "1:00 PM",
-      "sailings": 1,
+      "sailings": 10,
       "sold_out": 0,
       "sold_out_rate": 0.0,
       "often_sells_out": false
@@ -1009,17 +959,7 @@
       "day": "Saturday",
       "direction": "From New London",
       "time": "3:30 PM",
-      "sailings": 9,
-      "sold_out": 0,
-      "sold_out_rate": 0.0,
-      "often_sells_out": false
-    },
-    {
-      "dow": 6,
-      "day": "Saturday",
-      "direction": "From New London",
-      "time": "4:00 PM",
-      "sailings": 1,
+      "sailings": 10,
       "sold_out": 0,
       "sold_out_rate": 0.0,
       "often_sells_out": false
