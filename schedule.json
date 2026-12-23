@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T17:44:46",
+  "fetched_at": "2026-12-23T23:40:45",
   "days": [
     {
       "date": "2026-12-23",
@@ -16,26 +16,18 @@
               "time": "6:15 PM",
               "vehicle_spaces": 21
             }
-          ]
+          ],
+          "stale": true,
+          "stale_from": "2026-12-23T17:44:46"
         },
         {
           "direction": "From Fishers Island",
           "sailings": [
             {
-              "time": "8:15 AM",
-              "vehicle_spaces": 2
-            },
-            {
-              "time": "4:45 PM",
-              "vehicle_spaces": 16
-            },
-            {
-              "time": "7:00 PM",
-              "vehicle_spaces": 22
+              "time": "9:15 PM",
+              "vehicle_spaces": 25
             }
-          ],
-          "stale": true,
-          "stale_from": "2026-12-22T23:44:28"
+          ]
         }
       ]
     },
@@ -62,7 +54,9 @@
               "time": "6:15 PM",
               "vehicle_spaces": 22
             }
-          ]
+          ],
+          "stale": true,
+          "stale_from": "2026-12-23T17:44:46"
         },
         {
           "direction": "From Fishers Island",
@@ -83,7 +77,9 @@
               "time": "7:00 PM",
               "vehicle_spaces": 25
             }
-          ]
+          ],
+          "stale": true,
+          "stale_from": "2026-12-23T17:44:46"
         }
       ]
     },
@@ -96,7 +92,7 @@
           "sailings": [
             {
               "time": "10:00 AM",
-              "vehicle_spaces": 22
+              "vehicle_spaces": 21
             },
             {
               "time": "6:15 PM",
@@ -109,11 +105,11 @@
           "sailings": [
             {
               "time": "11:15 AM",
-              "vehicle_spaces": 19
+              "vehicle_spaces": 17
             },
             {
               "time": "7:00 PM",
-              "vehicle_spaces": 25
+              "vehicle_spaces": 24
             }
           ]
         }
@@ -224,7 +220,7 @@
           "sailings": [
             {
               "time": "7:00 AM",
-              "vehicle_spaces": 24
+              "vehicle_spaces": 21
             },
             {
               "time": "11:30 AM",
@@ -245,7 +241,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 23
+              "vehicle_spaces": 20
             },
             {
               "time": "12:45 PM",
@@ -496,7 +492,7 @@
             },
             {
               "time": "3:00 PM",
-              "vehicle_spaces": 25
+              "vehicle_spaces": 24
             },
             {
               "time": "6:15 PM",
@@ -609,7 +605,7 @@
             },
             {
               "time": "12:45 PM",
-              "vehicle_spaces": 16
+              "vehicle_spaces": 15
             },
             {
               "time": "4:45 PM",
