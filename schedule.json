@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T17:29:46",
+  "fetched_at": "2026-12-25T23:21:40",
   "days": [
     {
       "date": "2026-12-25",
@@ -8,6 +8,18 @@
         {
           "direction": "From New London",
           "sailings": [
+            {
+              "time": "7:00 AM",
+              "vehicle_spaces": 20
+            },
+            {
+              "time": "11:30 AM",
+              "vehicle_spaces": 22
+            },
+            {
+              "time": "3:30 PM",
+              "vehicle_spaces": 19
+            },
             {
               "time": "6:15 PM",
               "vehicle_spaces": 23
@@ -18,8 +30,20 @@
           "direction": "From Fishers Island",
           "sailings": [
             {
-              "time": "7:00 PM",
+              "time": "8:15 AM",
+              "vehicle_spaces": 19
+            },
+            {
+              "time": "12:45 PM",
               "vehicle_spaces": 22
+            },
+            {
+              "time": "4:45 PM",
+              "vehicle_spaces": 23
+            },
+            {
+              "time": "7:00 PM",
+              "vehicle_spaces": 25
             }
           ]
         }
@@ -86,11 +110,11 @@
             },
             {
               "time": "11:30 AM",
-              "vehicle_spaces": 24
+              "vehicle_spaces": 23
             },
             {
               "time": "3:00 PM",
-              "vehicle_spaces": 24
+              "vehicle_spaces": 22
             },
             {
               "time": "6:15 PM",
@@ -103,15 +127,15 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 22
+              "vehicle_spaces": 19
             },
             {
               "time": "12:45 PM",
-              "vehicle_spaces": 24
+              "vehicle_spaces": 21
             },
             {
               "time": "4:15 PM",
-              "vehicle_spaces": 22
+              "vehicle_spaces": 23
             },
             {
               "time": "7:00 PM",
@@ -138,7 +162,7 @@
             },
             {
               "time": "3:30 PM",
-              "vehicle_spaces": 22
+              "vehicle_spaces": 21
             },
             {
               "time": "6:15 PM",
@@ -151,7 +175,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 19
+              "vehicle_spaces": 18
             },
             {
               "time": "12:45 PM",
@@ -163,7 +187,7 @@
             },
             {
               "time": "7:00 PM",
-              "vehicle_spaces": 25
+              "vehicle_spaces": 24
             }
           ]
         }
@@ -182,7 +206,7 @@
             },
             {
               "time": "11:30 AM",
-              "vehicle_spaces": 21
+              "vehicle_spaces": 20
             },
             {
               "time": "3:30 PM",
@@ -327,7 +351,7 @@
           "sailings": [
             {
               "time": "11:15 AM",
-              "vehicle_spaces": 24
+              "vehicle_spaces": 22
             },
             {
               "time": "7:00 PM",
