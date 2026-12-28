@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T22:57:49Z",
+  "fetched_at": "2026-12-28T21:35:19Z",
   "used_fallback": false,
   "businesses": [
     {
@@ -557,7 +557,7 @@
           "end_date": "",
           "hours_by_dow": [
             "Closed",
-            "5:00 pm – 7:00 pm",
+            "5-7pm*",
             "9:00 am – 12:00 pm",
             "Closed",
             "9:00 am – 12:00 pm",

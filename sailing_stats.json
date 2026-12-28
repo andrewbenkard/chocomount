@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-27T22:57:49Z",
+  "generated_at": "2026-12-28T21:35:19Z",
   "window_days": 70,
   "min_sailings": 6,
   "sold_out_threshold": 0.333,
   "sailings": [
-    {
-      "dow": 0,
-      "day": "Sunday",
-      "direction": "From Fishers Island",
-      "time": "10:30 AM",
-      "sailings": 1,
-      "sold_out": 0,
-      "sold_out_rate": 0.0,
-      "often_sells_out": false
-    },
     {
       "dow": 0,
       "day": "Sunday",
@@ -170,16 +160,6 @@
       "direction": "From New London",
       "time": "7:00 AM",
       "sailings": 10,
-      "sold_out": 0,
-      "sold_out_rate": 0.0,
-      "often_sells_out": false
-    },
-    {
-      "dow": 0,
-      "day": "Sunday",
-      "direction": "From New London",
-      "time": "9:30 AM",
-      "sailings": 1,
       "sold_out": 0,
       "sold_out_rate": 0.0,
       "often_sells_out": false
