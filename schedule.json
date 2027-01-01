@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T00:07:06",
+  "fetched_at": "2027-01-01T18:44:47",
   "days": [
     {
       "date": "2027-01-01",
@@ -9,22 +9,14 @@
           "direction": "From New London",
           "sailings": [
             {
-              "time": "10:00 AM",
-              "vehicle_spaces": 20
-            },
-            {
               "time": "6:15 PM",
-              "vehicle_spaces": 24
+              "vehicle_spaces": 23
             }
           ]
         },
         {
           "direction": "From Fishers Island",
           "sailings": [
-            {
-              "time": "11:15 AM",
-              "vehicle_spaces": 16
-            },
             {
               "time": "7:00 PM",
               "vehicle_spaces": 25
@@ -63,7 +55,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 16
+              "vehicle_spaces": 15
             },
             {
               "time": "12:45 PM",
@@ -111,7 +103,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 23
+              "vehicle_spaces": 22
             },
             {
               "time": "12:45 PM",
@@ -159,7 +151,7 @@
           "sailings": [
             {
               "time": "8:15 AM",
-              "vehicle_spaces": 13
+              "vehicle_spaces": 12
             },
             {
               "time": "12:45 PM",
