@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2027-01-01T18:55:42Z",
+  "fetched_at": "2027-01-02T00:44:09Z",
   "days": {
     "2027-01-01": "Foggy, 42°F",
-    "2027-01-02": "Overcast, 42°F",
-    "2027-01-03": "Overcast, 41°F",
+    "2027-01-02": "Light drizzle, 42°F",
+    "2027-01-03": "Overcast, 40°F",
     "2027-01-04": "Clear sky, 44°F",
-    "2027-01-05": "Clear sky, 43°F",
-    "2027-01-06": "Overcast, 46°F",
-    "2027-01-07": "Light drizzle, 48°F",
+    "2027-01-05": "Clear sky, 45°F",
+    "2027-01-06": "Overcast, 45°F",
+    "2027-01-07": "Overcast, 47°F",
     "2027-01-08": "Overcast, 50°F",
-    "2027-01-09": "Light drizzle, 50°F",
-    "2027-01-10": "Light rain, 47°F",
-    "2027-01-11": "Rain, 42°F",
-    "2027-01-12": "Light rain, 44°F",
-    "2027-01-13": "Light showers, 45°F",
-    "2027-01-14": "Light drizzle, 44°F"
+    "2027-01-09": "Overcast, 51°F",
+    "2027-01-10": "Drizzle, 46°F",
+    "2027-01-11": "Rain, 44°F",
+    "2027-01-12": "Light showers, 41°F",
+    "2027-01-13": "Overcast, 42°F",
+    "2027-01-14": "Overcast, 39°F"
   }
 }
